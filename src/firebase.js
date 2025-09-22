@@ -16,13 +16,13 @@
 // };
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDEt0ieGysLPsigPSv0LgfEkkILy6LCTNI",
-  authDomain: "dada-65f4f.firebaseapp.com",
-  projectId: "dada-65f4f",
-  storageBucket: "dada-65f4f.firebasestorage.app",
-  messagingSenderId: "953614477740",
-  appId: "1:953614477740:web:8aa616b9018a1d0324f209",
-  measurementId: "G-7CF4BWTTSY"
+  apiKey: "AIzaSyD_zkphii9kcsVZLavV9_EQul4ZFNeoUeA",
+  authDomain: "daja1-34a12.firebaseapp.com",
+  projectId: "daja1-34a12",
+  storageBucket: "daja1-34a12.firebasestorage.app",
+  messagingSenderId: "416033935850",
+  appId: "1:416033935850:web:ba4e5c0c8fe30361e6e293",
+  measurementId: "G-2HNYPWTFNG"
 };
 
 // Initialize Firebase
